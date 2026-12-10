@@ -43,7 +43,6 @@
     mask-composite: subtract;
 }
 
-#gpio .pow3v3 .pin:before,
 #legend .pow3v3 .pin {
     border-radius: 0;
 }

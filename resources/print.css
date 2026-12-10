@@ -39,6 +39,7 @@ nav#gpio .pin::before {
 }
 
 nav#gpio .pow5v .pin::before,
+nav#gpio .pow3v3 .pin::before,
 nav#gpio .i2c .pin::before,
 nav#gpio .spi .pin::before,
 nav#gpio .pcm .pin::before,
